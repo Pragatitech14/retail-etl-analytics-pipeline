@@ -90,7 +90,7 @@ def build_dimensions(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
         "quarter": d["full_date"].dt.quarter,
         "year": d["full_date"].dt.year,
         "day_name": d["full_date"].dt.day_name(),
-        "is_weekend": d["full_date"].dt.dayofweek >= 5,
+        "is_weekend": d["full_date"].dt.day_of_week >= 5,
     })
     return {"dim_customer": dim_customer, "dim_product": dim_product,
             "dim_location": dim_location, "dim_date": dim_date}
