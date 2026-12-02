@@ -1,0 +1,17 @@
+region,city,city_revenue,rank_in_region,pct_of_total
+East,Patna,12704406.88,1,7.2
+East,Kolkata,11535615.61,2,6.53
+East,Guwahati,10443761.81,3,5.92
+East,Bhubaneswar,10240534.01,4,5.8
+North,Delhi,11911543.46,1,6.75
+North,Lucknow,11347837.05,2,6.43
+North,Chandigarh,11155591.06,3,6.32
+North,Jaipur,10323022.46,4,5.85
+South,Hyderabad,12966736.54,1,7.34
+South,Bengaluru,11448758.95,2,6.48
+South,Chennai,11010322.55,3,6.24
+South,Kochi,9231141.47,4,5.23
+West,Mumbai,12324673.97,1,6.98
+West,Ahmedabad,10453394.53,2,5.92
+West,Pune,9944824.47,3,5.63
+West,Nagpur,9514533.01,4,5.39

@@ -1,0 +1,14 @@
+{
+  "raw_rows": 10000,
+  "duplicates_removed": 147,
+  "invalid_rows_rejected": 65,
+  "clean_rows": 9788,
+  "clean_net_revenue": 176556697.83,
+  "loaded": {
+    "fact_sales": 9788,
+    "dim_customer": 1488,
+    "dim_product": 20,
+    "dim_location": 16,
+    "dim_date": 731
+  }
+}

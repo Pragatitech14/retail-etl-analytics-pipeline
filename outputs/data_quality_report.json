@@ -1,0 +1,52 @@
+[
+  {
+    "check": "Raw - duplicates - rejected == clean rows",
+    "passed": true,
+    "detail": "(10000 - 147 - 65 = 9788)"
+  },
+  {
+    "check": "Clean rows == rows in fact_sales",
+    "passed": true,
+    "detail": "(clean=9788, fact=9788)"
+  },
+  {
+    "check": "No orphan customer_key in fact_sales",
+    "passed": true,
+    "detail": "(orphans=0)"
+  },
+  {
+    "check": "No orphan product_key in fact_sales",
+    "passed": true,
+    "detail": "(orphans=0)"
+  },
+  {
+    "check": "No orphan location_key in fact_sales",
+    "passed": true,
+    "detail": "(orphans=0)"
+  },
+  {
+    "check": "No orphan date_key in fact_sales",
+    "passed": true,
+    "detail": "(orphans=0)"
+  },
+  {
+    "check": "order_id is unique",
+    "passed": true,
+    "detail": "(duplicates=0)"
+  },
+  {
+    "check": "net = gross - discount for all rows",
+    "passed": true,
+    "detail": "(violations=0)"
+  },
+  {
+    "check": "No NULL foreign keys",
+    "passed": true,
+    "detail": "(nulls=0)"
+  },
+  {
+    "check": "Net revenue in DB == net revenue computed in Pandas",
+    "passed": true,
+    "detail": "(db=176,556,697.83, pandas=176,556,697.83)"
+  }
+]
